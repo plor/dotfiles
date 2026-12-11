@@ -41,15 +41,9 @@ require('lazy').setup({
 
   require 'plugins/mini',
 
-  require 'plugins/treesitter',
-
-  require 'plugins/avante',
-
   require 'plugins/zenmode',
 
   require 'plugins/trouble',
-
-  require 'plugins/orgmode',
 
   -- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
   -- init.lua. If you want these files, they are in the repository, so you can just download them and
@@ -98,13 +92,4 @@ require('lazy').setup({
   },
 })
 
-local parser_config = require "nvim-treesitter.parsers".get_parser_configs()
-parser_config.org = {
-  install_info = {
-    url = 'https://github.com/emiasims/tree-sitter-org',
-    revision = 'main',
-    files = { 'src/parser.c', 'src/scanner.c' },
-  },
-  filetype = 'org',
-}
 -- vim: ts=2 sts=2 sw=2 et
